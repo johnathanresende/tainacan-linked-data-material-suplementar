@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-11-29T00:57:19Z</responseDate>
+  <request verb="GetRecord" identifier="oai:127.0.0.1:64" metadataPrefix="oai_dc">http://127.0.0.1:8082/wp-json/tainacan/v2/oai</request>
+  <GetRecord>
+    <record xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+      <header>
+        <identifier>oai:127.0.0.1:64</identifier>
+        <datestamp>2026-11-29T00:56:51Z</datestamp>
+        <setSpec>18</setSpec>
+      </header>
+      <metadata xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>VC01 item B</dc:title>
+          <dc:contributor>Ana | Bruno | Carlos</dc:contributor>
+          <dc:identifier>http://127.0.0.1:8082/objetos-museologicos/vc01-item-b/</dc:identifier>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>

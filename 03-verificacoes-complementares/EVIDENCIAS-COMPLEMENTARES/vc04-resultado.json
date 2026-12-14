@@ -1,0 +1,64 @@
+{
+    "verificacao": "VC-04",
+    "criterio_novo": "ID-04",
+    "criterio_original": "ID-05",
+    "natureza": "VERIFICACAO COMPLEMENTAR POSTERIOR, nao evidencia primaria da investigacao original",
+    "executado_em": "2026-11-29T01:04:28+00:00",
+    "ambiente": "instancia 5 (lab5), pacote oficial Tainacan 1.5.0, WP 7.1.5, PHP 8.3.6, MariaDB 10.11.14, porta 8082",
+    "script": "/home/claude/bin5/vc04-term-meta.php",
+    "taxonomia": {
+        "id": 30,
+        "slug": "tnc_tax_30",
+        "nome": "Conceitos"
+    },
+    "termo_alvo": {
+        "term_id": 2,
+        "nome": "Ceramica"
+    },
+    "valores_registrados": {
+        "uri_externa": "http://vocab.getty.edu/aat/300151343",
+        "skos_exactMatch": "https://www.wikidata.org/entity/Q13464614"
+    },
+    "retorno_gravacao": {
+        "uri_externa": {
+            "valor": false,
+            "tipo": "boolean",
+            "interpretacao": "falso: a chave unica ja existia ou a gravacao falhou"
+        },
+        "skos_exactMatch": {
+            "valor": false,
+            "tipo": "boolean",
+            "interpretacao": "falso: a chave unica ja existia ou a gravacao falhou"
+        }
+    },
+    "retorno_recuperacao": {
+        "uri_externa": "http://vocab.getty.edu/aat/300151343",
+        "skos_exactMatch": "https://www.wikidata.org/entity/Q13464614"
+    },
+    "coincide": {
+        "uri_externa": true,
+        "skos_exactMatch": true
+    },
+    "todas_as_metas": {
+        "user": [
+            "0"
+        ],
+        "header_image_id": [
+            ""
+        ],
+        "cover_page_id": [
+            ""
+        ],
+        "uri_externa": [
+            "http://vocab.getty.edu/aat/300151343"
+        ],
+        "skos_exactMatch": [
+            "https://www.wikidata.org/entity/Q13464614"
+        ]
+    },
+    "metodos_da_entidade": [],
+    "taxonomia_wp": {
+        "public": true,
+        "show_in_rest": false
+    }
+}

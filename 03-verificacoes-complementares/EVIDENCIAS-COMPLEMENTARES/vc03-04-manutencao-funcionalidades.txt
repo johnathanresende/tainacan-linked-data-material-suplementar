@@ -1,0 +1,16 @@
+VC-03 — manutencao das funcionalidades originais apos o registro experimental
+Comparacao com a linha de base tomada ANTES do registro.
+
+funcionalidade         antes do registro                  depois do registro
+------------------------------------------------------------------------------------
+exposer csv            200 text/csv 856                   200 text/csv 856
+exposer json-flat      200 application/json 4672          200 application/json 4672
+exposer html           200 text/html 3479                 200 text/html 3479
+OAI Identify           200 1369                           200 1369
+OAI ListSets           (nao medido antes)                 200 491
+OAI ListMetadataFormats (nao medido antes)                 200 732
+OAI ListIdentifiers    (nao medido antes)                 200 2000
+OAI ListRecords        (nao medido antes)                 200 10862
+API REST item 50       200 (sem exposer)                  200 7660
+pagina do item         200                                200 343415
+exposer inexistente    200 json padrao 20155              200 20155

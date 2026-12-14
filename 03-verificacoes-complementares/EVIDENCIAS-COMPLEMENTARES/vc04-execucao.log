@@ -1,0 +1,54 @@
+===== VC-04: term_meta sobre termo do Tainacan =====
+executado em: 2026-11-29T01:04:28+00:00 (verificacao posterior)
+
+taxonomia: Conceitos (tnc_tax_30)
+termo alvo: id=2  nome=Ceramica
+
+----- gravacao -----
+add_term_meta(2, 'uri_externa', 'http://vocab.getty.edu/aat/300151343', true)
+  retorno: false (tipo boolean)
+add_term_meta(2, 'skos_exactMatch', 'https://www.wikidata.org/entity/Q13464614', true)
+  retorno: false (tipo boolean)
+
+----- recuperacao -----
+get_term_meta(2, 'uri_externa', true)
+  retorno: 'http://vocab.getty.edu/aat/300151343'
+get_term_meta(2, 'skos_exactMatch', true)
+  retorno: 'https://www.wikidata.org/entity/Q13464614'
+
+----- todas as metas do termo -----
+Array
+(
+    [user] => Array
+        (
+            [0] => 0
+        )
+
+    [header_image_id] => Array
+        (
+            [0] => 
+        )
+
+    [cover_page_id] => Array
+        (
+            [0] => 
+        )
+
+    [uri_externa] => Array
+        (
+            [0] => http://vocab.getty.edu/aat/300151343
+        )
+
+    [skos_exactMatch] => Array
+        (
+            [0] => https://www.wikidata.org/entity/Q13464614
+        )
+
+)
+
+----- a entidade Term do Tainacan expoe campo proprio? -----
+metodos da entidade que mencionam uri/semantic/external/meta: (nenhum)
+
+taxonomia public=true  show_in_rest=false
+
+registro: vc/EVIDENCIAS-COMPLEMENTARES/vc04-resultado.json

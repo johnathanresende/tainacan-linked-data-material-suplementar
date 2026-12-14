@@ -1,0 +1,131 @@
+{
+ "verificacao": "VC-02",
+ "criterio_novo": "ID-03",
+ "criterio_original": "ID-04",
+ "executado_em": "2026-11-29T00:58:14Z",
+ "ambiente": "instancia 5 (lab5), pacote oficial 1.5.0, WP 7.1.5, PHP 8.3.6, MariaDB 10.11.14, tema tainacan-interface 2.9.0 (arvore Git), porta 8082",
+ "item_experimental": 64,
+ "slug_original": "vc01-item-b",
+ "uri_original": "http://127.0.0.1:8082/objetos-museologicos/vc01-item-b/",
+ "requisicao_uri_original_antes": {
+  "status": 200,
+  "location": null,
+  "bytes": 339075,
+  "titulo_na_pagina": true
+ },
+ "captura_formulario": "/home/claude/lab4-evidencias/telas/vc02-02-formulario-item.png",
+ "campos_visiveis": [
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": "false"
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Search metadata to filter...",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": "Ana"
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": "Bruno | Carlos"
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "[link](https://url.com)",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Type to add an existing item...",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Type to add an existing item...",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Click to see options or type to search...",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "mm/dd/yyyy",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "[link](https://url.com)",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Type to add an existing item...",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": "VC01 item B"
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "",
+   "valor": ""
+  },
+  {
+   "name": "",
+   "id": "",
+   "ph": "Type to add an existing item...",
+   "valor": ""
+  }
+ ],
+ "campo_de_slug_na_interface": "NAO LOCALIZADO",
+ "slug_depois": "vc01-item-b",
+ "uri_depois": "http://127.0.0.1:8082/objetos-museologicos/vc01-item-b/",
+ "slug_mudou": false
+}

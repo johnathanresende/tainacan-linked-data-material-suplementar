@@ -1,0 +1,16 @@
+===== VC-04b: distinguir 'gravacao falhou' de 'chave ja existia' =====
+executado em: 2026-11-29T01:05:09+00:00 (verificacao posterior)
+
+chave NOVA: vc04_chave_nova_20261129010509
+add_term_meta -> retorno: 15 (tipo integer)
+get_term_meta -> retorno: 'http://vocab.getty.edu/aat/300264092'
+
+--- repetindo a MESMA chave, agora existente ---
+add_term_meta -> retorno: false (tipo boolean)
+
+INTERPRETACAO: um identificador de meta no primeiro caso e false no segundo
+demonstram que o false observado em VC-04 decorre de a chave JA EXISTIR,
+e nao de falha de gravacao. As chaves preexistentes foram gravadas pelo
+fixture da investigacao original e herdadas pela cadeia de instancias.
+
+chave experimental removida: ''

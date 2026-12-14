@@ -1,0 +1,11 @@
+===== VC-01: separadores dentro dos valores =====
+
+metadado criado: id=62  nome=VC01 Colaboradores  multiple=yes  mapping={"dublin-core":"dc:contributor"}
+termo criado:    id=5  nome=Vaso &gt; cerimonial
+
+item A: id=63  slug=vc01-item-a
+  valores gravados: ["Ana | Bruno","Carlos"]
+item B: id=64  slug=vc01-item-b
+  valores gravados: ["Ana","Bruno | Carlos"]
+
+----- leitura pelo repositorio, antes de qualquer canal HTTP -----

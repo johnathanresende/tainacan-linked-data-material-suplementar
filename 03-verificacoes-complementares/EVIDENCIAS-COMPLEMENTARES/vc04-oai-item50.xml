@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-11-29T01:04:48Z</responseDate>
+  <request verb="GetRecord" identifier="oai:127.0.0.1:50" metadataPrefix="oai_dc">http://127.0.0.1:8082/wp-json/tainacan/v2/oai</request>
+  <GetRecord>
+    <record xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/">
+      <header>
+        <identifier>oai:127.0.0.1:50</identifier>
+        <datestamp>2026-11-26T15:17:41Z</datestamp>
+        <setSpec>18</setSpec>
+      </header>
+      <metadata xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Pote de ceramica ritual</dc:title>
+          <dc:creator>Mestre Ciriaco | Dona Tereza</dc:creator>
+          <dc:subject>Ceramica &gt; Ceramica ritual | Cestaria</dc:subject>
+          <dc:description>Objeto que relaciona pessoa, instituicao, lugar e conceito.</dc:description>
+          <dc:date>March 15, 1962</dc:date>
+          <dc:type>Recipiente ceramico</dc:type>
+          <dc:identifier>http://127.0.0.1:8082/objetos-museologicos/pote-de-ceramica-ritual/</dc:identifier>
+          <dc:identifier>Museu Experimental de Teste</dc:identifier>
+          <dc:source>https://id.loc.gov/authorities/subjects/sh85021622</dc:source>
+          <dc:coverage>Vale do Jequitinhonha</dc:coverage>
+          <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>

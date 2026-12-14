@@ -1,0 +1,11 @@
+{
+ "status": 200,
+ "cabecalhos": {
+  "Host": "127.0.0.1:8082",
+  "Date": "Sun, 29 Nov 2026 00:58:14 GMT",
+  "Connection": "close",
+  "X-Powered-By": "PHP/8.3.6",
+  "Content-Type": "text/html; charset=UTF-8",
+  "Link": "<http://127.0.0.1:8082/wp-json/>; rel=\"https://api.w.org/\""
+ }
+}

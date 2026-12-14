@@ -1,0 +1,6 @@
+# VC03 exposer trivial - instrumentacao de verificacao
+64	VC01 item B
+63	VC01 item A
+52	Pote utilitario de ceramica, titulo alterado
+50	Pote de ceramica ritual
+# total: 4

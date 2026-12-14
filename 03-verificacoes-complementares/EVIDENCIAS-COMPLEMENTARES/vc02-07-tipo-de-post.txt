@@ -1,0 +1,8 @@
+  name                 'tnc_col_18_item'
+  public               true
+  show_ui              false
+  show_in_menu         false
+  publicly_queryable   true
+  rewrite              {"slug":"objetos-museologicos","with_front":true,"pages":true,"feeds":true,"ep_mask":1}
+  supports             NULL
+  supports (get)       ["title","editor","thumbnail","revisions","page-attributes","post-formats","comments","autosave"]

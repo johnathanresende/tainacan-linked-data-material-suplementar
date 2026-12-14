@@ -1,0 +1,6 @@
+URI original : http://127.0.0.1:8082/objetos-museologicos/vc01-item-b/
+  antes da alteracao: {'status': 200, 'location': None, 'bytes': 339075, 'titulo_na_pagina': True}
+campo de slug na interface: NAO LOCALIZADO
+slug: vc01-item-b -> vc01-item-b | mudou: False
+
+registro: vc/EVIDENCIAS-COMPLEMENTARES/vc02-resultado.json
